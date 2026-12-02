@@ -1,4 +1,4 @@
-const CACHE = 'plan-sara-wokingham-2027-q7m2k-5dd733305e';
+const CACHE = 'plan-sara-wokingham-2027-q7m2k-34742b1d75';
 const PRECACHE = ['/', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE).catch(()=>{})).then(()=>self.skipWaiting()));
